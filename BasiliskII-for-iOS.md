@@ -5,7 +5,7 @@
 ## Notes
 
 ### Building with Xcode 11.3.1 on Mojave 10.14.6
-You will need to comment out the following lines (related to mouse pointer support for iOS 13.4 and above) for it to build:
+You will need to wrap the following lines (related to mouse pointer support for iOS 13.4 and above) in an `#ifdef __IPHONE_13_4` for it to build:
 - https://github.com/zydeco/macemu/blob/eb8d0a71054d450c09ec0220abf4407971ce9df9/BasiliskII/src/iOS/BasiliskII/B2ViewController.mm#L82-L85
 
 ### Keyboard Layouts
