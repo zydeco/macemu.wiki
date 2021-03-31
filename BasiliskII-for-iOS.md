@@ -6,11 +6,12 @@
 
 ### Building with Xcode 11.3.1 on Mojave 10.14.6
 You will need to comment out the following lines (related to mouse pointer support for iOS 13.4 and above) for it to build:
-https://github.com/zydeco/macemu/blob/eb8d0a71054d450c09ec0220abf4407971ce9df9/BasiliskII/src/iOS/BasiliskII/B2ViewController.mm#L82-L85
+- https://github.com/zydeco/macemu/blob/eb8d0a71054d450c09ec0220abf4407971ce9df9/BasiliskII/src/iOS/BasiliskII/B2ViewController.mm#L82-L85
 
 ### Keyboard Layouts
-These are defined in JSON and compiled to a custom format: https://github.com/zydeco/macemu/tree/ios/BasiliskII/src/iOS/Keyboard%20Layouts
+These are defined in JSON and compiled to a custom format: 
+- https://github.com/zydeco/macemu/tree/ios/BasiliskII/src/iOS/Keyboard%20Layouts
 
 ### Split Screen 
 Can be enabled by changing: `UIRequiresFullScreen = false` in `BasiliskII-Info.plist`:
-https://github.com/zydeco/macemu/blob/eb8d0a71054d450c09ec0220abf4407971ce9df9/BasiliskII/src/iOS/BasiliskII/BasiliskII-Info.plist#L103-L104
+- https://github.com/zydeco/macemu/blob/eb8d0a71054d450c09ec0220abf4407971ce9df9/BasiliskII/src/iOS/BasiliskII/BasiliskII-Info.plist#L103-L104
