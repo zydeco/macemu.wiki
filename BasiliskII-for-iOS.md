@@ -13,5 +13,5 @@ These are defined in JSON and compiled to a custom format:
 - https://github.com/zydeco/macemu/tree/ios/BasiliskII/src/iOS/Keyboard%20Layouts
 
 ### Split Screen 
-Can be enabled by changing: `UIRequiresFullScreen = false` in `BasiliskII-Info.plist`:
+Can be enabled by changing: `UIRequiresFullScreen` to be `false` in `BasiliskII-Info.plist`:
 - https://github.com/zydeco/macemu/blob/eb8d0a71054d450c09ec0220abf4407971ce9df9/BasiliskII/src/iOS/BasiliskII/BasiliskII-Info.plist#L103-L104
