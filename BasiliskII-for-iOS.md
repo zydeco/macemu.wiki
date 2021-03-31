@@ -17,3 +17,9 @@ Can be enabled by changing `BasiliskII-Info.plist`: `UIRequiresFullScreen` shoul
 - https://github.com/zydeco/macemu/blob/eb8d0a71054d450c09ec0220abf4407971ce9df9/BasiliskII/src/iOS/BasiliskII/BasiliskII-Info.plist#L103-L104
 - The very top of the screen (where the iPadOS status bar would be) will become unresponsive to touch due to the Slide Over indicator.
 - This would need to be managed/avoided by the screen layout of BasiliskII, but this raises more issues.
+
+### Apple Pencil
+This is just supported as regular touch and drawing works well and is very responsive.
+- Palm rejection is missing
+- Pressure sensitivity is missing
+- Multi touch seems to be missing
