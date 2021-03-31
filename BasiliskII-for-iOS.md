@@ -18,7 +18,7 @@ Can be enabled by changing `BasiliskII-Info.plist`: `UIRequiresFullScreen` shoul
 - This would need to be managed/avoided by the screen layout of BasiliskII, but this raises more issues.
 
 ### Apple Pencil
-This is just supported as regular touch and drawing works well and is very responsive.
+This is just supported as regular touch. Drawing works well and is very responsive.
 - Palm rejection is missing
 - Pressure sensitivity is missing
 - Multi touch seems to be missing
