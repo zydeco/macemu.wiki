@@ -15,3 +15,4 @@ These are defined in JSON and compiled to a custom format:
 ### Split View Support
 Can be enabled by changing `BasiliskII-Info.plist`: `UIRequiresFullScreen` should be `false`
 - https://github.com/zydeco/macemu/blob/eb8d0a71054d450c09ec0220abf4407971ce9df9/BasiliskII/src/iOS/BasiliskII/BasiliskII-Info.plist#L103-L104
+- The very top of the screen (where the iPadOS status bar would be) may become unresponsive to touch.
