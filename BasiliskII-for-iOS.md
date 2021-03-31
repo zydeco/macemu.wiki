@@ -1,4 +1,4 @@
-# BasiliskII for iOS
+# Source
 
 - https://github.com/zydeco/macemu/tree/ios/BasiliskII/src/iOS
 
