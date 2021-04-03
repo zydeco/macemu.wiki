@@ -20,7 +20,7 @@ Can be enabled by changing `BasiliskII-Info.plist`: `UIRequiresFullScreen` shoul
 - This would need to be managed/avoided by the screen layout of BasiliskII, but this raises more issues.
 
 ### File Sharing
-BasiliskII gets a drive that is mapped to the iOS file sharing folder of the app. 
+A drive appears on the desktop that is mapped to the iOS file sharing folder of the app. 
 - You can use Files to transfer files into or out of the emulated machine
 - Share Sheet also works for getting files into the emulated machine
 
