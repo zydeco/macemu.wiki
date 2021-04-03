@@ -12,6 +12,8 @@ You will need to wrap the following lines (related to mouse pointer support for 
 ### Keyboard Layouts
 These are defined in JSON and compiled to a custom format: 
 - https://github.com/zydeco/macemu/tree/ios/BasiliskII/src/iOS/Keyboard%20Layouts
+- several regional layouts are provided
+- you don't have to make your own
 
 ### Split View Support
 Can be enabled by changing `BasiliskII-Info.plist`: `UIRequiresFullScreen` should be `false`
