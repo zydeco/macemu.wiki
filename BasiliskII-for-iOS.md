@@ -19,6 +19,9 @@ Can be enabled by changing `BasiliskII-Info.plist`: `UIRequiresFullScreen` shoul
 - The very top of the screen (where the iPadOS status bar would be) will become unresponsive to touch due to the Slide Over indicator.
 - This would need to be managed/avoided by the screen layout of BasiliskII, but this raises more issues.
 
+### File Sharing
+BasiliskII gets a drive that is mapped to file sharing folder. You can use Files to transfer files into or out of the emulated machine. Share Sheet also works for getting files into the emulated machine. 
+
 ### Apple Pencil
 This is supported the same way as regular touch so it acts as a mouse. Drawing works well and is very responsive, even at lower Hz.
 - Palm rejection is missing
