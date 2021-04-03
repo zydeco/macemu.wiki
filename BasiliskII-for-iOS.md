@@ -1,6 +1,8 @@
 ## Source Code
 - https://github.com/zydeco/macemu/tree/ios/BasiliskII/src/iOS
 
+Make sure to clone the repo and switch to the `ios` branch. 
+
 ## Notes
 
 ### Building with Xcode 11.3.1 on Mojave 10.14.6
